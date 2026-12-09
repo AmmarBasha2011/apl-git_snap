@@ -1,20 +1,20 @@
 {
-  "name": "git_snap",
-  "package": "git-snap",
-  "version": "1.0.0",
-  "title": "مكتبة git_snap — مكتبة gitsnap للغة APL للغة APL",
-  "description": "مكتبة gitsnap للغة APL. كلمات عربية للغة APL تلف حزمة gitsnap.",
-  "entry": "git_snap_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "git-snap"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "git_snap"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-git_snap"
+ "name": "git_snap",
+ "package": "git-snap",
+ "version": "1.0.0",
+ "title": "مكتبة git_snap للغة APL",
+ "description": "مكتبة gitsnap للغة APL. كلمات عربية للغة APL تلف حزمة gitsnap.",
+ "entry": "git_snap_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "git-snap"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "git_snap"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-git_snap"
 }
